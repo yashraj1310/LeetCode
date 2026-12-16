@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/yashraj1310/LeetCode/tree/master/0016-3sum-closest) |
 | [0039-combination-sum](https://github.com/yashraj1310/LeetCode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/yashraj1310/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/yashraj1310/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yashraj1310/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/yashraj1310/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -665,4 +666,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/yashraj1310/LeetCode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/yashraj1310/LeetCode/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
