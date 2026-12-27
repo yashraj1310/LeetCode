@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/yashraj1310/LeetCode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/yashraj1310/LeetCode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3842-toggle-light-bulbs](https://github.com/yashraj1310/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/yashraj1310/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yashraj1310/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashraj1310/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/yashraj1310/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/yashraj1310/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashraj1310/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2864-maximum-odd-binary-number](https://github.com/yashraj1310/LeetCode/tree/master/2864-maximum-odd-binary-number) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yashraj1310/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/yashraj1310/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
