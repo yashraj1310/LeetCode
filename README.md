@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/yashraj1310/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yashraj1310/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/yashraj1310/LeetCode/tree/master/0993-cousins-in-binary-tree) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/yashraj1310/LeetCode/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1267-count-servers-that-communicate](https://github.com/yashraj1310/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1302-deepest-leaves-sum](https://github.com/yashraj1310/LeetCode/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/yashraj1310/LeetCode/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -698,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/yashraj1310/LeetCode/tree/master/0210-course-schedule-ii) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/yashraj1310/LeetCode/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/yashraj1310/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/yashraj1310/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/yashraj1310/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
