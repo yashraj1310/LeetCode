@@ -720,6 +720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/yashraj1310/LeetCode/tree/master/0743-network-delay-time) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/yashraj1310/LeetCode/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/yashraj1310/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [1791-find-center-of-star-graph](https://github.com/yashraj1310/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/yashraj1310/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/yashraj1310/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2392-build-a-matrix-with-conditions](https://github.com/yashraj1310/LeetCode/tree/master/2392-build-a-matrix-with-conditions) |
